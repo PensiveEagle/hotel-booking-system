@@ -4,6 +4,12 @@ version = "0.1.0"
 description = "An application that enables the user to book hotels. Built using Python."
 readme = "README.md"
 requires-python = "~=3.15"
+dependencies = [
+    "numpy==2.5.5",
+    "pandas==3.1.2",
+    "python-dateutil==4.0.0",
+    "tzdata==2026.6"
+]
 
 [project.scripts]
 PE-hbs = "hotel_booking_system:main"
