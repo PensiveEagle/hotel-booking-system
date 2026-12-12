@@ -1,0 +1,8 @@
+# Python files
+__pycache__
+dist/
+build/
+**.egg-info
+
+# Virtual Environments
+.venv/
