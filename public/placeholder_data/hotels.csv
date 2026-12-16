@@ -1,4 +1,4 @@
-id,name,city,capacity,available
-134,Tourist Sunny Apartment,Anchorage,4,yes
-188,Snow Palace,New Delhi,5,no
-655,City Break Inn,Porto-Novo,3,no
+id,name,capacity,city,available
+134,Tourist Sunny Apartment,4,Anchorage,yes
+188,Snow Palace,5,New Delhi,no
+655,City Break Inn,3,Porto-Novo,no
